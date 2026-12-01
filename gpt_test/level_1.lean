@@ -71,7 +71,8 @@ theorem decidable_iff_re_and_complement_re_direct
       and_true,
       exists_const,
       true_eq_decide_iff,
-      false_eq_decide_iff
+      false_eq_decide_iff,
+      and_self -- AND is idempotent!
     ]
 
     exact Decidable.em (p x)
