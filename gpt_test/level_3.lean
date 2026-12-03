@@ -20,7 +20,7 @@ abbrev DecisionClass := Set DecisionProblem
 
 abbrev History := List (Word × Bool)
 
-/--
+/-
 Self-delimiting framing of a bitstring.
 
 Each source bit `b` becomes `true,b`, and `false` terminates the frame.
@@ -29,11 +29,11 @@ Thus concatenated frames can be parsed uniquely.
 def frame (x : Word) : Word :=
   x.flatMap (fun b => [true, b]) ++ [false]
 
-/-- Encoding of a pair of bitstrings. -/
+/- Encoding of a pair of bitstrings. -/
 def encodePair (x y : Word) : Word :=
   frame x ++ frame y
 
-/--
+/-
 The adaptive oracle evaluator used for relativized polynomial time.
 
 `fuel` bounds the number of oracle queries and `cap` bounds their length.
@@ -83,7 +83,7 @@ The concrete self-delimiting encodings for histories and pairs still
 have to be wired into this definition.
 -/
 
-/--
+/-
 The intended `P^O`.
 
 This is the definition supplied by the current CSLib extension layer:
@@ -102,7 +102,7 @@ polynomial-time `nextQ` and `final`.
 --             nextQ final O x
 --             (queryCount.eval x.length) [] = true)}
 
-/--
+/-
 The intended `NP^O`: the same computation, preceded by an existential
 polynomial-length witness.
 -/
