@@ -12,12 +12,12 @@ maxSynthPendingDepth = 3
 [[require]]
 name = "cslib"
 scope = "leanprover"
-rev = "main"   
+rev = "v4.37.0-rc1"
 
 [[require]]
 name = "mathlib"
 scope = "leanprover-community"
-rev = "v4.36.0"
+rev = "31ce06ea"
 
 [[lean_lib]]
 name = "LeanProofs"
